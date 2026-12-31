@@ -1,4 +1,5 @@
 import type {NextConfig} from 'next';
+import {initOpenNextCloudflareForDev} from '@opennextjs/cloudflare';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -19,7 +20,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  output: 'standalone',
   poweredByHeader: false,
   transpilePackages: ['motion'],
   experimental: {
@@ -83,3 +83,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+initOpenNextCloudflareForDev();
